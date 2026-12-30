@@ -42,6 +42,12 @@ A web-based platform that automates university audit document verification.
 
 ## 📈 Learning Activity
 
-[![solved.ac profile](https://mazassumnida.wtf/api/generate_badge?boj=doyunkim1234)](https://solved.ac/profile/doyunkim1234)
-
-[![Duolingo Stats](https://duolingo-streak-tracker.vercel.app/api/card/DOYUNKIM1234?theme=owl&variant=compact)](https://www.duolingo.com/profile/DOYUNKIM1234)
+<p>
+  <a href="https://solved.ac/profile/doyunkim1234">
+    <img src="https://mazassumnida.wtf/api/generate_badge?boj=doyunkim1234" height="145" alt="solved.ac profile"/>
+  </a>
+  &nbsp;
+  <a href="https://www.duolingo.com/profile/DOYUNKIM1234">
+    <img src="https://duolingo-streak-tracker.vercel.app/api/card/DOYUNKIM1234?theme=owl&variant=compact" height="145" alt="Duolingo Stats"/>
+  </a>
+</p>
