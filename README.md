@@ -6,6 +6,8 @@ I am interested in backend engineering, database systems, and building reliable 
 
 [![solved.ac profile](https://mazassumnida.wtf/api/generate_badge?boj=doyunkim1234)](https://solved.ac/profile/doyunkim1234)
 
+![Duolingo Stats](https://duolingo-streak-tracker.vercel.app/api/card/DOYUNKIM1234?theme=owl&variant=default)
+
 ## Projects
 
 ### [Pingopingo](https://github.com/kakaotechcampus-4/ktc4-chungnam-2) — Kakao Tech Campus 4th
